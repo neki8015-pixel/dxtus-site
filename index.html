@@ -1,0 +1,308 @@
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Привет, Некитос!</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: linear-gradient(180deg, #2a0055, #000000);
+      font-family: Arial, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* ===== НЕОНОВЫЙ ФОН ===== */
+    #neon-bg {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: -2;
+      background: radial-gradient(circle at center, #ff00ff20, #000 80%);
+      animation: pulse 5s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0% { filter: blur(40px); opacity: 0.6; }
+      50% { filter: blur(70px); opacity: 1; }
+      100% { filter: blur(40px); opacity: 0.6; }
+    }
+
+    /* ===== ШАПКА ===== */
+    header {
+      width: 100%;
+      padding: 40px 0;
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== МЕНЮ ===== */
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 15px 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 25px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 30px #ff00ff60;
+      margin-bottom: 40px;
+    }
+
+    nav ul li {
+      background: linear-gradient(135deg, #ff00f7, #8a00ff);
+      padding: 15px 22px;
+      border-radius: 15px;
+      font-size: 18px;
+      transition: 0.3s;
+      box-shadow: 0 0 20px #ff00ff80;
+    }
+
+    nav ul li:hover {
+      transform: scale(1.12);
+      background: black;
+      box-shadow: 0 0 30px #ff00ff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* ===== ФОТО ДРУГА ===== */
+    .friend-photo {
+      width: 450px;
+      max-width: 90%;
+      border-radius: 20px;
+      animation: float 6s infinite ease-in-out;
+      transition: 0.4s;
+      box-shadow: 0 0 40px #ff00ff80;
+    }
+
+    @keyframes float {
+      0% { transform: rotate(0deg); }
+      33% { transform: rotate(360deg); }
+      66% { transform: rotate(0deg); }
+      100% { transform: rotate(-360deg); }
+    }
+
+    .friend-photo:hover {
+      transform: scale(1.04);
+      box-shadow: 0 0 55px #ff00ff;
+    }
+
+    /* ===== СЕКЦИИ ===== */
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .block {
+      max-width: 800px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.06);
+      box-shadow: 0 0 25px #ff00ff50;
+      backdrop-filter: blur(10px);
+      margin-bottom: 40px;
+      animation: pop 0.7s ease;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* ===== МОБИЛКА ===== */
+    @media (max-width: 600px) {
+      nav ul li { width: 100%; text-align: center; }
+      .block { padding: 20px; }
+    }
+
+    /* ===== ПАРТЕРСКИЕ ПРИКОЛЫ ===== */
+
+    #particles {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: -1;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<div id="neon-bg"></div>
+<canvas id="particles"></canvas>
+
+<header>
+  <h1 style="font-size:44px; margin-bottom:20px; text-shadow:0 0 25px #ff00ff;">
+    Привет, Некитос 😎🔥
+  </h1>
+
+  <nav>
+    <ul>
+      <li><a href="https://1whbjv.com/casino?p=u2f7&sub1=019ab189-5c9c-720d-a030-d0d645d23a5d">Главный трэш</a></li>
+      <li><a href="https://mellstroy-game.uno/">Фриспины Некиту</a></li>
+      <li><a href="https://yandex.ru/games/app/179563">Играй как бог</a></li>
+      <li><a href="https://case-battle.fans/?ref=lgo">Пойти в минус</a></li>
+    </ul>
+  </nav>
+
+  <!-- ТВОЯ ФОТОГРАФИЯ ТУТ — НЕ ТРОГАЮ -->
+  <img src="C:\Users\dxtus\Downloads\photo_2025-05-17_16-47-41.jpg"
+       class="friend-photo"
+       alt="Некитос лучший">
+</header>
+
+<section>
+  <div class="block">
+    <h2>Кто такой Некитос?</h2>
+    <p style="margin-top:15px;">
+      Некитос — легенда вселенной. Он настолько силён, что JavaScript начинает работать быстрее,
+      когда он открывает браузер.
+    </p>
+  </div>
+
+  <div class="block">
+    <h2>Факт дня:</h2>
+    <p>
+      Если Некитос заходит в казино — казино отключает сервер, чтобы избежать убытков.
+    </p>
+  </div>
+
+  <div class="block">
+    <h2>Почёт Некиту</h2>
+    <p>
+      Каждый лайк под этим сайтом повышает шанс Некиту выпасть нож в CS на +0.0001%.
+      <br>Но шанс всё равно 0.
+    </p>
+  </div>
+</section>
+
+<script>
+/* ===== ЧАСТИЦЫ ===== */
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+canvas.width = innerWidth;
+canvas.height = innerHeight;
+
+const particles = [];
+const colors = ["#ff00ff", "#ff66ff", "#b300ff", "#ff33cc"];
+
+class Particle {
+  constructor() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 3 + 1;
+    this.speedY = Math.random() * 1 + 0.2;
+    this.color = colors[Math.floor(Math.random() * colors.length)];
+  }
+
+  update() {
+    this.y += this.speedY;
+    if (this.y > canvas.height) this.y = 0;
+  }
+
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
+    ctx.fillStyle = this.color;
+    ctx.fill();
+  }
+}
+
+function initParticles() {
+  for (let i = 0; i < 150; i++) particles.push(new Particle());
+}
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => { p.update(); p.draw(); });
+  requestAnimationFrame(animateParticles);
+}
+
+initParticles();
+animateParticles();
+
+
+/* ===== ПРИКОЛ — СЛУЧАЙНЫЕ ФРАЗЫ ===== */
+const funnyLines = [
+  "Некитос зашёл — интернет ускорился",
+  "Некитос лучше всех нас вместе взятых",
+  "Некит нажал F — сервер упал",
+  "День без Некита — день зря",
+  "Некитос — причина глобального потепления (от его красоты)"
+];
+
+setInterval(() => {
+  const txt = funnyLines[Math.floor(Math.random() * funnyLines.length)];
+  const bubble = document.createElement("div");
+
+  bubble.innerText = txt;
+  bubble.style.position = "fixed";
+  bubble.style.left = Math.random() * 70 + "%";
+  bubble.style.top = "100%";
+  bubble.style.padding = "10px 20px";
+  bubble.style.borderRadius = "15px";
+  bubble.style.background = "#ff00ff";
+  bubble.style.color = "white";
+  bubble.style.fontWeight = "bold";
+  bubble.style.boxShadow = "0 0 15px #ff00ff";
+  bubble.style.transition = "6s linear";
+
+  document.body.appendChild(bubble);
+
+  setTimeout(() => { bubble.style.top = "-10%"; }, 50);
+  setTimeout(() => { bubble.remove(); }, 7000);
+}, 6000);
+</script>
+<div id="startScreen" style="
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 9999;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+">
+  <h2 style="font-size:32px; margin-bottom:20px;">Нажми, чтобы войти</h2>
+  <p style="opacity:0.7;">и включить индийский разнос 🔥💃</p>
+</div>
+
+<!-- Здесь укажи путь к своему mp3 файлу -->
+<audio id="memeMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const startScreen = document.getElementById("startScreen");
+  const music = document.getElementById("memeMusic");
+
+  startScreen.addEventListener("click", () => {
+    music.play();
+    startScreen.style.opacity = "0";
+    startScreen.style.transition = "1s";
+    setTimeout(() => startScreen.remove(), 1000);
+  });
+</script>
+</body>
+</html>
